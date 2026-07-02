@@ -1,0 +1,26 @@
+# Redrob Hackathon — Python Dependencies
+
+# Core ML/NLP
+sentence-transformers==2.2.2
+torch==2.0.0
+numpy==1.24.3
+scipy==1.10.1
+
+# Data handling
+pandas==2.0.0
+python-docx==0.8.11  # For reading .docx files
+
+# Utilities
+tqdm==4.65.0
+pyyaml==6.0
+
+# Testing/Validation
+pytest==7.3.1
+
+# Optional: Streamlit (for sandbox/demo)
+streamlit==1.22.0
+
+# Note on GPU:
+# To use GPU (for faster local testing), replace torch==2.0.0 with:
+#   torch==2.0.0+cu118 -f https://download.pytorch.org/whl/torch_stable.html
+# But GPU is NOT allowed during final ranking (CPU-only constraint)
